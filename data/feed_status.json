@@ -12,7 +12,7 @@
     "ok": true
   },
   "https://anchor.fm/s/1059e8940/podcast/rss": {
-    "latest": "2026-12-07 05:00 UTC",
+    "latest": "2026-12-14 05:00 UTC",
     "ok": true
   },
   "https://anchor.fm/s/370d6ccc/podcast/rss": {
@@ -40,7 +40,7 @@
     "ok": true
   },
   "https://audioboom.com/channels/5104635.rss": {
-    "latest": "2026-12-07 06:19 UTC",
+    "latest": "2026-12-14 06:21 UTC",
     "ok": true
   },
   "https://audioboom.com/channels/5144387.rss": {
@@ -112,7 +112,7 @@
     "ok": true
   },
   "https://feeds.captivate.fm/retrohangover/": {
-    "latest": "2026-12-06 19:00 UTC",
+    "latest": "2026-12-13 19:00 UTC",
     "ok": true
   },
   "https://feeds.megaphone.fm/AMGAC9705074721": {
@@ -140,7 +140,7 @@
     "ok": true
   },
   "https://feeds.megaphone.fm/STU5682506591": {
-    "latest": "2026-12-07 06:00 UTC",
+    "latest": "2026-12-14 06:00 UTC",
     "ok": true
   },
   "https://feeds.megaphone.fm/buttonboys": {
@@ -164,7 +164,7 @@
     "ok": true
   },
   "https://kotaku.com/rss": {
-    "latest": "2026-12-13 16:44 UTC",
+    "latest": "2026-12-13 23:27 UTC",
     "ok": true
   },
   "https://latam.ign.com/feed.xml": {
@@ -176,7 +176,7 @@
     "ok": true
   },
   "https://nintendoeverything.com/feed": {
-    "latest": "2026-12-13 15:00 UTC",
+    "latest": "2026-12-14 04:50 UTC",
     "ok": true
   },
   "https://pinecast.com/feed/the-minnmax-show": {
@@ -256,11 +256,11 @@
     "ok": true
   },
   "https://vandal.elespanol.com/xml.cgi": {
-    "latest": "2026-12-13 11:45 UTC",
+    "latest": "2026-12-14 07:45 UTC",
     "ok": true
   },
   "https://www.destructoid.com/feed/": {
-    "latest": "2026-12-13 07:14 UTC",
+    "latest": "2026-12-14 06:48 UTC",
     "ok": true
   },
   "https://www.eurogamer.net/feed": {
@@ -276,11 +276,11 @@
     "ok": true
   },
   "https://www.gematsu.com/feed": {
-    "latest": "2026-12-12 18:45 UTC",
+    "latest": "2026-12-13 18:57 UTC",
     "ok": true
   },
   "https://www.nintendolife.com/feeds/latest": {
-    "latest": "2026-12-13 14:00 UTC",
+    "latest": "2026-12-13 23:00 UTC",
     "ok": true
   },
   "https://www.patreon.com/public-rss/80117?show=800722": {
@@ -288,15 +288,15 @@
     "ok": true
   },
   "https://www.pcgamer.com/rss/": {
-    "latest": "2026-12-13 17:00 UTC",
+    "latest": "2026-12-14 01:00 UTC",
     "ok": true
   },
   "https://www.polygon.com/rss/index.xml": {
-    "latest": "2026-12-13 17:00 UTC",
+    "latest": "2026-12-14 03:23 UTC",
     "ok": true
   },
   "https://www.pushsquare.com/feeds/latest": {
-    "latest": "2026-12-13 14:30 UTC",
+    "latest": "2026-12-14 01:00 UTC",
     "ok": true
   },
   "https://www.rockpapershotgun.com/feed/": {
@@ -320,7 +320,7 @@
     "ok": true
   },
   "https://www.timeextension.com/feed": {
-    "latest": "2026-12-13 16:00 UTC",
+    "latest": "2026-12-13 18:00 UTC",
     "ok": true
   },
   "https://www.vg247.com/feed": {
@@ -484,12 +484,16 @@
     "ok": false
   },
   "youtube:UC-2Y8dQb0S6DtpxNgAKoJKA": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-12 18:45 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UC0KU8F9jJqSLS11LRXvFWmg": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-13 17:00 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UC0M0rxSz3IF0CsSour1iWmw": {
     "latest": "2026-12-04 17:00 UTC",
@@ -732,8 +736,10 @@
     "ok": true
   },
   "youtube:UCW7h-1mymnJ96akzjrmiIgA": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-11 05:41 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UCW_sIU3MaWW5cXSjGqNIvbw": {
     "latest": "2026-12-13 12:00 UTC",
@@ -776,8 +782,10 @@
     "ok": true
   },
   "youtube:UC_ntXHv-XdKCD7CPynVvnQw": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-13 17:01 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UCbI-X9F07inmxYvQKDBOU7Q": {
     "latest": "2026-12-11 15:35 UTC",
@@ -840,8 +848,10 @@
     "ok": true
   },
   "youtube:UCjBp_7RuDBUYbd1LegWEJ8g": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-12 20:00 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UCjFaPUcJU1vwk193mnW_w1w": {
     "latest": "2026-12-12 22:32 UTC",
@@ -884,8 +894,10 @@
     "ok": true
   },
   "youtube:UCqDS7KWjAPKv-7ZSlro9OiQ": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-11 20:04 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UCr613nJgA50o8DUUT00qHvw": {
     "latest": "2026-12-10 19:33 UTC",
@@ -908,8 +920,10 @@
     "ok": true
   },
   "youtube:UCvZHe-SP3xC7DdOk4Ri8QBw": {
+    "error": "HTTP 503",
+    "failing_since": "2026-12-14 07:53 UTC",
     "latest": "2026-12-10 23:10 UTC",
-    "ok": true
+    "ok": false
   },
   "youtube:UCw5YkWj0TfjZrQEgG8u9JjQ": {
     "latest": "2026-12-13 14:01 UTC",
