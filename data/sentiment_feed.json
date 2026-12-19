@@ -1,7 +1,151 @@
 {
-  "last_updated": "2026-12-19 02:12:18 UTC",
+  "last_updated": "2026-12-19 07:57:10 UTC",
   "total_tracked_feeds": 219,
   "items": [
+    {
+      "headline": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+      "source": "Gematsu",
+      "source_type": "news",
+      "feed": "https://www.gematsu.com/feed",
+      "link": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 07:00 UTC"
+    },
+    {
+      "headline": "Nintendo Switch eShop charts – December 19, 2026 – Smash Bros. Ultimate holds off BioShock",
+      "source": "Nintendo Everything",
+      "source_type": "news",
+      "feed": "https://nintendoeverything.com/feed",
+      "link": "https://nintendoeverything.com/nintendo-switch-eshop-charts-december-19-2026/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 05:50 UTC"
+    },
+    {
+      "headline": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+      "source": "Nintendo Life",
+      "source_type": "news",
+      "feed": "https://www.nintendolife.com/feeds/latest",
+      "link": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 05:45 UTC"
+    },
+    {
+      "headline": "All classes in No Rest for the Wicked and how to unlock them",
+      "source": "Destructoid",
+      "source_type": "news",
+      "feed": "https://www.destructoid.com/feed/",
+      "link": "https://www.destructoid.com/all-classes-in-no-rest-for-the-wicked-and-how-to-unlock-them/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 05:21 UTC"
+    },
+    {
+      "headline": "5 things want to see from the next 3D Mario on Nintendo Switch 2",
+      "source": "Nintendo Everything",
+      "source_type": "news",
+      "feed": "https://nintendoeverything.com/feed",
+      "link": "https://nintendoeverything.com/5-things-want-to-see-from-the-next-3d-mario-on-nintendo-switch-2/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 05:00 UTC"
+    },
+    {
+      "headline": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
+      "source": "Polygon.com",
+      "source_type": "news",
+      "feed": "https://www.polygon.com/rss/index.xml",
+      "link": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 60,
+      "timestamp": "2026-12-19 05:00 UTC"
+    },
+    {
+      "headline": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+      "source": "Kotaku",
+      "source_type": "news",
+      "feed": "https://kotaku.com/rss",
+      "link": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 04:52 UTC"
+    },
+    {
+      "headline": "All NBA 2K27 2KTV answers: Episode 1-14",
+      "source": "Destructoid",
+      "source_type": "news",
+      "feed": "https://www.destructoid.com/feed/",
+      "link": "https://www.destructoid.com/all-nba-2k27-2ktv-answers-season-13/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 04:29 UTC"
+    },
+    {
+      "headline": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
+      "source": "Polygon.com",
+      "source_type": "news",
+      "feed": "https://www.polygon.com/rss/index.xml",
+      "link": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 04:00 UTC"
+    },
+    {
+      "headline": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
+      "source": "Polygon.com",
+      "source_type": "news",
+      "feed": "https://www.polygon.com/rss/index.xml",
+      "link": "https://www.polygon.com/forgotten-ps-vita-games/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 04:00 UTC"
+    },
+    {
+      "headline": "Zelda: Ocarina of Time Nintendo Switch 2 remake on sale for the first time since launch",
+      "source": "Nintendo Everything",
+      "source_type": "news",
+      "feed": "https://nintendoeverything.com/feed",
+      "link": "https://nintendoeverything.com/zelda-ocarina-of-time-nintendo-switch-2-remake-on-sale-for-the-first-time-since-launch/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": true,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 03:52 UTC"
+    },
+    {
+      "headline": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+      "source": "Nintendo Life",
+      "source_type": "news",
+      "feed": "https://www.nintendolife.com/feeds/latest",
+      "link": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 02:55 UTC"
+    },
     {
       "headline": "The Avengers reminisce about older video games on PC. #avengers #doomsday #pc #gaming #ign",
       "source": "YouTube: IGN",
@@ -25,6 +169,18 @@
       "is_remaster_rumor": false,
       "sentiment": 50,
       "timestamp": "2026-12-19 02:00 UTC"
+    },
+    {
+      "headline": "Xbox expands partnership with Skydance to develop Halo film, Warcraft TV series",
+      "source": "Gematsu",
+      "source_type": "news",
+      "feed": "https://www.gematsu.com/feed",
+      "link": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 01:55 UTC"
     },
     {
       "headline": "John Hancock Interview! + RG DDS & Duo Lite Plus Impressions, IINE Dioscuri Reveal & CES Preview!",
@@ -183,6 +339,18 @@
       "timestamp": "2026-12-19 00:30 UTC"
     },
     {
+      "headline": "Every Winner of Game Informer's Game Of The Year Award Since 1992 (Feat. Jordan Minor)",
+      "source": "Podcast: The Game Informer Show",
+      "source_type": "podcast",
+      "feed": "https://www.spreaker.com/show/6639255/episodes/feed",
+      "link": "https://www.spreaker.com/episode/every-winner-of-game-informer-s-game-of-the-year-award-since-1992-feat-jordan-minor--77142969",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 00:30 UTC"
+    },
+    {
       "headline": "Spaceballs: The New One is being released in Schwartz Vision: Ludicrous Format. #avengers #parody",
       "source": "YouTube: IGN",
       "source_type": "youtube",
@@ -207,7 +375,7 @@
       "timestamp": "2026-12-19 00:20 UTC"
     },
     {
-      "headline": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "headline": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "source": "PCGamer latest",
       "source_type": "news",
       "feed": "https://www.pcgamer.com/rss/",
@@ -217,6 +385,18 @@
       "is_remaster_rumor": false,
       "sentiment": 50,
       "timestamp": "2026-12-19 00:11 UTC"
+    },
+    {
+      "headline": "A Night Duty has come to Nintendo Switch",
+      "source": "Nintendo Everything",
+      "source_type": "news",
+      "feed": "https://nintendoeverything.com/feed",
+      "link": "https://nintendoeverything.com/a-night-duty-has-come-to-nintendo-switch/",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-19 00:10 UTC"
     },
     {
       "headline": "Talking Point: What Are You Playing This Weekend? - Issue 663",
@@ -289,6 +469,30 @@
       "is_remaster_rumor": false,
       "sentiment": 50,
       "timestamp": "2026-12-18 23:30 UTC"
+    },
+    {
+      "headline": "Naruto: Ninja Duel launches in 2027 worldwide",
+      "source": "Gematsu",
+      "source_type": "news",
+      "feed": "https://www.gematsu.com/feed",
+      "link": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-18 23:30 UTC"
+    },
+    {
+      "headline": "The Alternative Game of the Year Awards 2026",
+      "source": "Podcast: The Back Page: A Video Games Podcast",
+      "source_type": "podcast",
+      "feed": "https://feeds.acast.com/public/shows/6249ec6c14fbed0013d3ce7e",
+      "link": "https://shows.acast.com/the-back-page-a-video-games-podcast/episodes/the-alternative-game-of-the-year-awards-2026",
+      "matched_game": null,
+      "match_score": 0,
+      "is_remaster_rumor": false,
+      "sentiment": 50,
+      "timestamp": "2026-12-18 23:24 UTC"
     },
     {
       "headline": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
@@ -27625,18 +27829,6 @@
       "is_remaster_rumor": false,
       "sentiment": 50,
       "timestamp": "2026-12-12 04:26 UTC"
-    },
-    {
-      "headline": "All NBA 2K27 2KTV answers: Episode 1-13",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/all-nba-2k27-2ktv-answers-season-13/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-12 04:15 UTC"
     },
     {
       "headline": "Until Dawn 2 LIVE : Cast and Game Preview :  Alamo Drafthouse Los Angeles",
@@ -59497,186 +59689,6 @@
       "is_remaster_rumor": false,
       "sentiment": 50,
       "timestamp": "2026-12-05 08:00 UTC"
-    },
-    {
-      "headline": "Can I get the 1% drop rate cards I need for my deck? | Yu-Gi-Oh Forbidden Memories (PS1)",
-      "source": "YouTube: PeteDorr",
-      "source_type": "youtube",
-      "feed": "youtube:UCeTvRtfRFyWXdO_ZbyArPjA",
-      "link": "https://www.youtube.com/watch?v=ce7vLArx8sA",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 07:40 UTC"
-    },
-    {
-      "headline": "Warner Bros. December 2026 Nintendo Switch 2 and Switch sale live with LEGO Star Wars, Mortal Kombat 1, more at new low prices",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/warner-bros-december-2026-nintendo-switch-2-and-switch-sale-live-with-lego-star-wars-mortal-kombat-1-more-at-new-low-prices/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 06:50 UTC"
-    },
-    {
-      "headline": "Let's Play GTA San Andreas DE (PS4) - Part 7",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/watch?v=RmUKnL42JmY",
-      "matched_game": "Grand Theft Auto: San Andreas",
-      "match_score": 100,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 06:29 UTC"
-    },
-    {
-      "headline": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 06:05 UTC"
-    },
-    {
-      "headline": "Best players for FC 27 Cold Tuesday Night Evolution",
-      "source": "Destructoid",
-      "source_type": "news",
-      "feed": "https://www.destructoid.com/feed/",
-      "link": "https://www.destructoid.com/best-players-for-fc-27-cold-tuesday-night-evolution/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 60,
-      "timestamp": "2026-12-05 05:52 UTC"
-    },
-    {
-      "headline": "Nintendo Switch eShop charts – December 5, 2026 – Metroid Dread gets another bump, now in the top 5",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/nintendo-switch-eshop-charts-december-5-2026/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 05:50 UTC"
-    },
-    {
-      "headline": "Why some people aren’t happy with Zelda: Ocarina of Time’s recent update",
-      "source": "Nintendo Everything",
-      "source_type": "news",
-      "feed": "https://nintendoeverything.com/feed",
-      "link": "https://nintendoeverything.com/zelda-ocarina-of-time-glitch-patches/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 05:00 UTC"
-    },
-    {
-      "headline": "8 Fantasy Books With the Most Expansive Worldbuilding",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/fantasy-books-with-the-most-expansive-worldbuilding/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 05:00 UTC"
-    },
-    {
-      "headline": "Nissan March (HK11) From Kaido Racer PlayStation 2 #ps2 #shorts",
-      "source": "YouTube: Jimbo Gaming PlayStation 2 ",
-      "source_type": "youtube",
-      "feed": "youtube:UCXspo7eyvzUh2k9d4JGLNRg",
-      "link": "https://www.youtube.com/shorts/AVFUXxBTUVY",
-      "matched_game": "Kaido Racer",
-      "match_score": 90,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 05:00 UTC"
-    },
-    {
-      "headline": "Marvel Contest of Champions - THE BATTLEREALM CALLS",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=PtKOANf8w2o",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 03:52 UTC"
-    },
-    {
-      "headline": "Marvel Contest of Champions: Empire of Doom Saga Part 2 - Official Doom and Devastation Trailer",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/watch?v=5Iorbpula_g",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 03:50 UTC"
-    },
-    {
-      "headline": "Marvel's Digital App is Officially Shutting Down in 2026",
-      "source": "Polygon.com",
-      "source_type": "news",
-      "feed": "https://www.polygon.com/rss/index.xml",
-      "link": "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 02:58 UTC"
-    },
-    {
-      "headline": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
-      "source": "Nintendo Life",
-      "source_type": "news",
-      "feed": "https://www.nintendolife.com/feeds/latest",
-      "link": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 02:30 UTC"
-    },
-    {
-      "headline": "CORE 548: All Hail The Queen",
-      "source": "Podcast: CORE - Core Gaming for Core Gamers",
-      "source_type": "podcast",
-      "feed": "https://feeds.acast.com/public/shows/6500f421d570420011d0e34b",
-      "link": "https://shows.acast.com/core-a-heroes-of-the-storm-podcast/episodes/core-548-all-hail-the-queen",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 02:29 UTC"
-    },
-    {
-      "headline": "Aaron Paul fist bumping Royd in Dispatch is now canon. #dispatch #aaronpaul #mechaman #gaming #ign",
-      "source": "YouTube: IGN",
-      "source_type": "youtube",
-      "feed": "youtube:UCKy1dAqELo0zrOtPkf0eTMw",
-      "link": "https://www.youtube.com/shorts/M-slfkF9KKw",
-      "matched_game": null,
-      "match_score": 0,
-      "is_remaster_rumor": false,
-      "sentiment": 50,
-      "timestamp": "2026-12-05 02:25 UTC"
     }
   ]
 }
