@@ -88,7 +88,7 @@
     "ok": true
   },
   "https://feeds.acast.com/public/shows/6500f421d570420011d0e34b": {
-    "latest": "2026-12-24 21:43 UTC",
+    "latest": "2027-01-01 02:13 UTC",
     "ok": true
   },
   "https://feeds.acast.com/public/shows/6500f7e38c35840011fa822f": {
@@ -156,7 +156,7 @@
     "ok": true
   },
   "https://feeds.simplecast.com/Urk3897_": {
-    "latest": "2026-12-25 08:00 UTC",
+    "latest": "2027-01-01 08:00 UTC",
     "ok": true
   },
   "https://feeds.transistor.fm/rpgfan-retro-encounter": {
@@ -176,7 +176,7 @@
     "ok": true
   },
   "https://nintendoeverything.com/feed": {
-    "latest": "2026-12-31 23:00 UTC",
+    "latest": "2027-01-01 04:19 UTC",
     "ok": true
   },
   "https://pinecast.com/feed/the-minnmax-show": {
@@ -260,7 +260,7 @@
     "ok": true
   },
   "https://www.destructoid.com/feed/": {
-    "latest": "2026-12-31 22:10 UTC",
+    "latest": "2027-01-01 08:11 UTC",
     "ok": true
   },
   "https://www.eurogamer.net/feed": {
@@ -276,16 +276,12 @@
     "ok": true
   },
   "https://www.gematsu.com/feed": {
-    "error": "HTTP 403",
-    "failing_since": "2027-01-01 00:35 UTC",
     "latest": "2026-12-31 18:02 UTC",
-    "ok": false
+    "ok": true
   },
   "https://www.nintendolife.com/feeds/latest": {
-    "error": "HTTP 403",
-    "failing_since": "2027-01-01 00:35 UTC",
     "latest": "2026-12-31 18:30 UTC",
-    "ok": false
+    "ok": true
   },
   "https://www.patreon.com/public-rss/80117?show=800722": {
     "latest": "2026-12-31 15:00 UTC",
@@ -296,14 +292,12 @@
     "ok": true
   },
   "https://www.polygon.com/rss/index.xml": {
-    "latest": "2026-12-31 22:05 UTC",
+    "latest": "2027-01-01 05:00 UTC",
     "ok": true
   },
   "https://www.pushsquare.com/feeds/latest": {
-    "error": "HTTP 403",
-    "failing_since": "2027-01-01 00:35 UTC",
-    "latest": "2026-12-31 16:00 UTC",
-    "ok": false
+    "latest": "2026-12-31 20:00 UTC",
+    "ok": true
   },
   "https://www.rockpapershotgun.com/feed/": {
     "latest": "2026-12-31 17:00 UTC",
@@ -326,10 +320,8 @@
     "ok": true
   },
   "https://www.timeextension.com/feed": {
-    "error": "HTTP 403",
-    "failing_since": "2027-01-01 00:35 UTC",
     "latest": "2026-12-31 18:00 UTC",
-    "ok": false
+    "ok": true
   },
   "https://www.vg247.com/feed": {
     "latest": "2026-06-02 08:41 UTC",
@@ -524,7 +516,7 @@
     "ok": true
   },
   "youtube:UC3IYhdamzjvEJ9CwkQa4RAw": {
-    "latest": "2026-12-31 16:42 UTC",
+    "latest": "2027-01-01 05:06 UTC",
     "ok": true
   },
   "youtube:UC3ltptWa0xfrDweghW94Acg": {
@@ -556,7 +548,7 @@
     "ok": true
   },
   "youtube:UC6W4xz9_OdWf2kF_yL7UbEQ": {
-    "latest": "2027-01-01 00:05 UTC",
+    "latest": "2027-01-01 03:31 UTC",
     "ok": true
   },
   "youtube:UC6yzV_xgKn8r77FkcmZyMSg": {
@@ -572,7 +564,7 @@
     "ok": true
   },
   "youtube:UC7hgDFSPvJVIUx_b8i1cILA": {
-    "latest": "2026-12-30 18:30 UTC",
+    "latest": "2027-01-01 08:00 UTC",
     "ok": true
   },
   "youtube:UC7qPftDWPw9XuExpSgfkmJQ": {
@@ -636,7 +628,7 @@
     "ok": true
   },
   "youtube:UCGIY_O-8vW4rfX98KlMkvRg": {
-    "latest": "2026-12-29 20:00 UTC",
+    "latest": "2027-01-01 08:01 UTC",
     "ok": true
   },
   "youtube:UCJ2ZDzMRgSrxmwphstrm8Ww": {
@@ -756,7 +748,7 @@
     "ok": true
   },
   "youtube:UCXspo7eyvzUh2k9d4JGLNRg": {
-    "latest": "2026-12-31 05:00 UTC",
+    "latest": "2027-01-01 05:00 UTC",
     "ok": true
   },
   "youtube:UCYWd5Q-C8M-OeDzKo86CAeg": {
@@ -800,7 +792,7 @@
     "ok": true
   },
   "youtube:UCeTvRtfRFyWXdO_ZbyArPjA": {
-    "latest": "2027-01-01 00:12 UTC",
+    "latest": "2027-01-01 06:56 UTC",
     "ok": true
   },
   "youtube:UCefAbzsWZE4uXU-mqQMrr4Q": {
@@ -844,7 +836,7 @@
     "ok": true
   },
   "youtube:UCitsvZeConV2Im24BVFH8hg": {
-    "latest": "2026-12-31 21:00 UTC",
+    "latest": "2027-01-01 04:11 UTC",
     "ok": true
   },
   "youtube:UCjBp_7RuDBUYbd1LegWEJ8g": {
